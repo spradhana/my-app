@@ -1,0 +1,7 @@
+EVALUATE
+ROW(
+    "CreatedSalesUnits", CONVERT([Created Sales (Units)], DOUBLE),
+    "OpenStores", CONVERT([Open Stores], DOUBLE),
+    "PLGroupRevenueEUR", CONVERT([P&L Group Revenue (Amount, EUR)], DOUBLE),
+    "MAGEWIndex", CONVERT([MAGEW (Index)], DOUBLE)
+)

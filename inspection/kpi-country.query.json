@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nCALCULATETABLE(\nROW(\n    \"CreatedSalesUnits\", CONVERT([Created Sales (Units)], DOUBLE),\n    \"OpenStores\", CONVERT([Open Stores], DOUBLE),\n    \"PLGroupRevenueEUR\", CONVERT([P&L Group Revenue (Amount, EUR)], DOUBLE),\n    \"MAGEWIndex\", CONVERT([MAGEW (Index)], DOUBLE)\n),\n    TREATAS({\"Schweiz\"}, 'dim_StoreProfile'[Country])\n)" }

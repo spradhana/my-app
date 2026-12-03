@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nTOPN(\n    10,\n    SUMMARIZECOLUMNS(\n        'dim_Company'[CountryCode],\n        'dim_Company'[CompanyName],\n        \"CreatedSalesUnits\", [Created Sales (Units)],\n        \"PLGroupRevenueEUR\", [P&L Group Revenue (Amount, EUR)]\n    ),\n    [CreatedSalesUnits],\n    DESC\n)" }

@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nSELECTCOLUMNS(\n    FILTER(INFO.VIEW.COLUMNS(), [Table] = \"dim_Dates\" && [IsHidden] = FALSE),\n    \"Column\", [Name],\n    \"DataType\", [DataType],\n    \"Format\", [FormatString],\n    \"Category\", [DataCategory]\n)\nORDER BY [Column] ASC" }

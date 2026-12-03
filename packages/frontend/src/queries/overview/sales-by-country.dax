@@ -1,0 +1,14 @@
+EVALUATE
+TOPN(
+    12,
+    SUMMARIZECOLUMNS(
+        'dim_StoreProfile'[Country],
+        FILTER('dim_StoreProfile', NOT ISBLANK('dim_StoreProfile'[Country])),
+        "CreatedSalesUnits", CONVERT([Created Sales (Units)], DOUBLE),
+        "OpenStores", CONVERT([Open Stores], DOUBLE),
+        "PLGroupRevenueEUR", CONVERT([P&L Group Revenue (Amount, EUR)], DOUBLE)
+    ),
+    [CreatedSalesUnits],
+    DESC
+)
+ORDER BY [CreatedSalesUnits] DESC

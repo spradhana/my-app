@@ -1,0 +1,25 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 280,
+  "mark": {
+    "type": "area",
+    "line": true,
+    "point": true,
+    "tooltip": true
+  },
+  "encoding": {
+    "x": {
+      "field": "dim_DatesYearMonth",
+      "type": "ordinal",
+      "sort": null,
+      "title": "Month",
+      "axis": { "labelAngle": -35 }
+    },
+    "y": {
+      "field": "CreatedSalesUnits",
+      "type": "quantitative",
+      "title": "Created sales (units)"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"query":"EVALUATE\r\nROW(\r\n    \"CreatedSalesUnits\", CONVERT([Created Sales (Units)], DOUBLE),\r\n    \"OpenStores\", CONVERT([Open Stores], DOUBLE),\r\n    \"PLGroupRevenueEUR\", CONVERT([P&L Group Revenue (Amount, EUR)], DOUBLE),\r\n    \"MAGEWIndex\", CONVERT([MAGEW (Index)], DOUBLE)\r\n)\r\n"}

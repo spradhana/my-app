@@ -1,0 +1,52 @@
+id: testapp-sanjiv
+name: Testapp_Sanjiv
+version: 1.0.0
+services:
+  connectors:
+    enabled: true
+  auth:
+    enabled: true
+    fabric:
+      enabled: true
+      externalEntraExchange: true
+    password:
+      enabled: false
+    allowedRedirectUris:
+      - http://localhost:5173
+      - http://localhost:5174
+      - http://127.0.0.1:5174
+      - https://silky-cave-2ffb011c06-westeurope.webapp.fabricapps.net
+      - http://localhost:5175
+      - http://127.0.0.1:5175
+      - https://elite-frost-f25623d287-westeurope.webapp.fabricapps.net
+      - https://tame-ember-3fd0e1e670-westeurope.webapp.fabricapps.net
+      - https://fine-relic-934e8276b0-westeurope.webapp.fabricapps.net
+  data:
+    enabled: true
+    path: packages/data
+    buildCommand: npm run build
+    dialect: mssql
+  staticHosting:
+    enabled: true
+    path: packages/frontend
+    folder: dist
+    buildCommand: npm run build:fabric
+    indexDocument: index.html
+    assetAccess: protected
+    embedded:
+      only: false
+  storage:
+    enabled: false
+  functions:
+    enabled: false
+connectors:
+  - name: salesmodel
+    type: fabric-semanticmodel
+    config:
+      workspaceId: 9ff97cc7-12a4-43bb-87da-3ab10a590ee1
+      itemId: 3a14cd38-91e4-41ca-ae14-a64fc4daf946
+    auth:
+      type: delegated
+    version: "1"
+    operations:
+      - name: executeQuery

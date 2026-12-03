@@ -1,0 +1,16 @@
+{
+  "deployments": {
+    "con-playground": {
+      "fabricItemId": "dfedb859-e00f-4a80-9afc-9c3495604f0f",
+      "itemName": "testapp-sanjiv",
+      "fabricApiUrl": "https://westeurope.pbidedicated.windows.net/v1/tenants/61a0273d-4a4d-4063-9c02-99d52e7406fd/workspaces/9ff97cc7-12a4-43bb-87da-3ab10a590ee1/appbackends/dfedb859-e00f-4a80-9afc-9c3495604f0f/BaaSService/",
+      "fabricWorkspaceId": "9ff97cc7-12a4-43bb-87da-3ab10a590ee1",
+      "fabricTenantId": "61a0273d-4a4d-4063-9c02-99d52e7406fd",
+      "publishableKey": "pk-rXUd2OqYDLvP4cspEqD3",
+      "hostingUrl": "https://silky-cave-2ffb011c06-westeurope.webapp.fabricapps.net",
+      "fabricDeepLink": "https://app.fabric.microsoft.com/groups/9ff97cc7-12a4-43bb-87da-3ab10a590ee1/appbackends/dfedb859-e00f-4a80-9afc-9c3495604f0f?ctid=61a0273d-4a4d-4063-9c02-99d52e7406fd",
+      "deployedAt": "2026-11-17T13:11:34.017Z"
+    }
+  },
+  "active": "con-playground"
+}

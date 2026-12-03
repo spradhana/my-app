@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nSELECTCOLUMNS(\n    FILTER(INFO.VIEW.COLUMNS(), ([Table] = \"dim_Company\" || [Table] = \"dim_StoreProfile\" || [Table] = \"fct_SalesUnits\" || [Table] = \"fct_ProfitLossGroup\") && [IsHidden] = FALSE),\n    \"Table\", [Table],\n    \"Column\", [Name],\n    \"DataType\", [DataType],\n    \"Format\", [FormatString]\n)\nORDER BY [Table] ASC, [Column] ASC" }

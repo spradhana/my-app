@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nSELECTCOLUMNS(\n    INFO.VIEW.MEASURES(),\n    \"Table\", [Table],\n    \"Measure\", [Name],\n    \"Format\", [FormatString],\n    \"Folder\", [DisplayFolder]\n)\nORDER BY [Table] ASC, [Measure] ASC" }

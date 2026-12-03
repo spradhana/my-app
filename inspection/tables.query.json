@@ -1,0 +1,1 @@
+{ "query": "EVALUATE\nSELECTCOLUMNS(\n    FILTER(INFO.VIEW.TABLES(), [IsHidden] = FALSE),\n    \"Name\", [Name],\n    \"StorageMode\", [StorageMode],\n    \"DataCategory\", [DataCategory]\n)\nORDER BY [Name] ASC" }

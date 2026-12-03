@@ -1,0 +1,28 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 320,
+  "params": [
+    {
+      "name": "countrySel",
+      "select": {
+        "type": "point",
+        "fields": ["dim_StoreProfileCountry"]
+      }
+    }
+  ],
+  "mark": { "type": "bar", "tooltip": true, "cursor": "pointer" },
+  "encoding": {
+    "y": {
+      "field": "dim_StoreProfileCountry",
+      "type": "nominal",
+      "sort": "-x",
+      "title": "Country"
+    },
+    "x": {
+      "field": "CreatedSalesUnits",
+      "type": "quantitative",
+      "title": "Created sales (units)"
+    }
+  }
+}

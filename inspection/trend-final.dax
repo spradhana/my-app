@@ -1,0 +1,13 @@
+EVALUATE
+TOPN(
+    12,
+    SUMMARIZECOLUMNS(
+        'dim_Dates'[YearMonth],
+        'dim_Dates'[YearMonthNumber],
+        "CreatedSalesUnits", CONVERT([Created Sales (Units)], DOUBLE),
+        "PLGroupRevenueEUR", CONVERT([P&L Group Revenue (Amount, EUR)], DOUBLE)
+    ),
+    'dim_Dates'[YearMonthNumber],
+    DESC
+)
+ORDER BY 'dim_Dates'[YearMonthNumber] ASC
