@@ -40,19 +40,19 @@ export function SalesTrendChart({
     <section className="rounded-xl border border-border/80 bg-card p-500">
       <header className="mb-400">
         <h2 className="font-heading text-500 font-semibold tracking-tight">
-          Monthly created sales
+          Monatliche erstellte Verkäufe
         </h2>
         <p className="mt-100 text-300 text-muted-foreground">
           {selectedCountry
-            ? `Last 12 months · filtered to ${selectedCountry}`
-            : 'Last 12 months from OneBigData'}
+            ? `Letzte 12 Monate · gefiltert auf ${selectedCountry}`
+            : 'Letzte 12 Monate aus OneBigData'}
         </p>
       </header>
       <QueryState
         isLoading={isLoading}
         error={error}
         queryError={queryError}
-        loadingLabel="Loading sales trend…"
+        loadingLabel="Verkaufstrend wird geladen…"
         className="min-h-[280px]"
       >
         {dataTable ? (

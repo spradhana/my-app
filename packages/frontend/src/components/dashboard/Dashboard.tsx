@@ -15,22 +15,14 @@ export function Dashboard() {
             <p className="text-200 font-semibold uppercase tracking-[0.14em] text-primary">
               OneBigData
             </p>
-            <h1 className="mt-200 flex flex-wrap items-baseline gap-x-300 gap-y-100 font-heading text-hero-800 font-semibold tracking-tight">
-              <span className="font-display title-glossy">
-                Store performance
-              </span>
-              <span
-                className="text-hero-700 font-medium text-primary"
-                lang="zh-Hans"
-              >
-                门店业绩
-              </span>
+            <h1 className="mt-200 font-heading text-hero-800 font-semibold tracking-tight text-white [text-shadow:0_1px_2px_rgba(15,23,42,0.45)]">
+              <span className="font-display">Filialleistung</span>
             </h1>
             <p className="mt-200 max-w-2xl text-300 text-muted-foreground">
-              Live KPIs and trends from the Fabric semantic model — sales units,
-              open stores, and P&L group revenue.
+              Live-KPIs und Trends aus dem Fabric-Semantikmodell — Verkaufseinheiten,
+              offene Filialen und P&L-Gruppenumsatz.
               {selectedCountry
-                ? ` Filtered to ${selectedCountry}.`
+                ? ` Gefiltert auf ${selectedCountry}.`
                 : ''}
             </p>
           </div>

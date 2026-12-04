@@ -11,7 +11,7 @@ export function QueryState({
   isLoading,
   error,
   queryError,
-  loadingLabel = 'Loading…',
+  loadingLabel = 'Wird geladen…',
   className,
   children,
 }: QueryStateProps) {

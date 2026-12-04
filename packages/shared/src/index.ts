@@ -13,22 +13,22 @@ export interface DeskRecord {
 
 export interface DeskBookingRecord {
   id: string;
-  bookingDate: string;
+  bookingKey?: string | null;
+  day: string;
   desk_id: string;
   desk_name?: string | null;
-  owner_id: string;
+  email?: string | null;
 }
 
-export interface DeskReservationRecord {
+export interface EmployeeRecord {
   id: string;
-  reservationKey: string;
-  reservationDate: string;
-  desk_id: string;
-  owner_id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
 }
 
 export type UniversalAppSchema = {
   Desk: DeskRecord;
   DeskBooking: DeskBookingRecord;
-  DeskReservation: DeskReservationRecord;
+  Employee: EmployeeRecord;
 };

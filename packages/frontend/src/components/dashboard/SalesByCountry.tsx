@@ -82,12 +82,12 @@ export function SalesByCountry({
         <header className="mb-400 flex flex-wrap items-start justify-between gap-300">
           <div>
             <h2 className="font-heading text-500 font-semibold tracking-tight">
-              Sales by country
+              Verkäufe nach Land
             </h2>
             <p className="mt-100 text-300 text-muted-foreground">
               {selectedCountry
-                ? `Cross-filtering dashboard to ${selectedCountry}`
-                : 'Click a bar to cross-filter KPIs and trend'}
+                ? `Dashboard gefiltert auf ${selectedCountry}`
+                : 'Balken anklicken, um KPIs und Trend zu filtern'}
             </p>
           </div>
           {selectedCountry ? (
@@ -96,7 +96,7 @@ export function SalesByCountry({
               onClick={() => onCountryChange?.(null)}
               className="rounded-md border border-border bg-background px-300 py-100 text-200 font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              Clear filter
+              Filter zurücksetzen
             </button>
           ) : null}
         </header>
@@ -104,7 +104,7 @@ export function SalesByCountry({
           isLoading={isLoading}
           error={error}
           queryError={queryError}
-          loadingLabel="Loading country sales…"
+          loadingLabel="Länderverkäufe werden geladen…"
           className="min-h-[320px]"
         >
           {dataTable ? (
@@ -123,17 +123,17 @@ export function SalesByCountry({
       <section className="rounded-xl border border-border/80 bg-card p-500">
         <header className="mb-400">
           <h2 className="font-heading text-500 font-semibold tracking-tight">
-            Country detail
+            Länderdetails
           </h2>
           <p className="mt-100 text-300 text-muted-foreground">
-            Sales, open stores, and P&L revenue
+            Verkäufe, offene Filialen und P&L-Umsatz
           </p>
         </header>
         <QueryState
           isLoading={isLoading}
           error={error}
           queryError={queryError}
-          loadingLabel="Loading country table…"
+          loadingLabel="Ländertabelle wird geladen…"
           className="min-h-[320px]"
         >
           {dataTable ? (

@@ -17,13 +17,11 @@ function explicitTheme(): boolean | undefined {
 }
 
 /**
- * Defaults to light unless the app or host explicitly chooses a theme.
+ * Defaults to dark unless the app or host explicitly chooses a theme.
  * A user toggle overrides host appearance for the current document.
  */
 export function useAppTheme() {
-  const [isDark, setIsDark] = useState(
-    () => explicitTheme() ?? document.documentElement.classList.contains('dark')
-  );
+  const [isDark, setIsDark] = useState(() => explicitTheme() ?? true);
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', isDark);
@@ -31,7 +29,7 @@ export function useAppTheme() {
 
   useEffect(() => {
     const observer = new MutationObserver(() => {
-      setIsDark(explicitTheme() ?? false);
+      setIsDark(explicitTheme() ?? true);
     });
     observer.observe(document.documentElement, {
       attributes: true,

@@ -12,42 +12,42 @@ afterEach(() => {
 });
 
 describe('app theme', () => {
-  it('defaults to light even when the system prefers dark', () => {
-    const matchMedia = vi.fn(() => ({ matches: true }));
+  it('defaults to dark even when the system prefers light', () => {
+    const matchMedia = vi.fn(() => ({ matches: false }));
     vi.stubGlobal('matchMedia', matchMedia);
     const { result } = renderHook(useAppTheme);
 
-    expect(result.current.isDark).toBe(false);
-    expect(document.documentElement).not.toHaveClass('dark');
+    expect(result.current.isDark).toBe(true);
+    expect(document.documentElement).toHaveClass('dark');
     expect(matchMedia).not.toHaveBeenCalled();
   });
 
   it.each(['data-theme', 'data-appearance'])(
     'honors an explicit %s theme',
     (attribute) => {
-      document.documentElement.setAttribute(attribute, 'dark');
+      document.documentElement.setAttribute(attribute, 'light');
       const { result } = renderHook(useAppTheme);
-      expect(result.current.isDark).toBe(true);
-      expect(document.documentElement).toHaveClass('dark');
+      expect(result.current.isDark).toBe(false);
+      expect(document.documentElement).not.toHaveClass('dark');
     }
   );
 
-  it('honors a dark class supplied before mounting', () => {
+  it('honors a dark class supplied before mounting when theme attrs are absent', () => {
     document.documentElement.classList.add('dark');
     const { result } = renderHook(useAppTheme);
     expect(result.current.isDark).toBe(true);
   });
 
-  it('tracks host appearance changes and returns to light when the override is removed', async () => {
+  it('tracks host appearance changes and returns to dark when the override is removed', async () => {
     const { result } = renderHook(useAppTheme);
     await act(async () =>
-      document.documentElement.setAttribute('data-appearance', 'dark')
+      document.documentElement.setAttribute('data-appearance', 'light')
     );
-    expect(result.current.isDark).toBe(true);
+    expect(result.current.isDark).toBe(false);
     await act(async () =>
       document.documentElement.removeAttribute('data-appearance')
     );
-    expect(result.current.isDark).toBe(false);
+    expect(result.current.isDark).toBe(true);
   });
 
   it('keeps a manual light choice when the host is dark', async () => {

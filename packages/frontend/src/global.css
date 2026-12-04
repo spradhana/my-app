@@ -8,9 +8,9 @@
    `useCssTheme()` and project them into a JS theme object (Vega's SVG output
    cannot resolve `var()` references). */
 @theme static {
-  --color-brand: #dc2626; /* bar/area fills, button-like brand surfaces */
-  --color-brand-foreground: #b91c1c; /* line/point marks, branded text & emphasis */
-  --color-brand-highlight: #fecaca;
+  --color-brand: #7c3aed; /* bar/area fills, button-like brand surfaces */
+  --color-brand-foreground: #6d28d9; /* line/point marks, branded text & emphasis */
+  --color-brand-highlight: #ddd6fe;
   --color-hover: #eef2f6; /* row/cell hover surface in DataGrid + visuals */
 }
 
@@ -172,9 +172,9 @@
     --color-input: #2a3a4a;
     --color-ring: #f87171;
 
-    --color-brand: #f87171;
-    --color-brand-foreground: #fca5a5;
-    --color-brand-highlight: #7f1d1d;
+    --color-brand: #8b5cf6;
+    --color-brand-foreground: #a78bfa;
+    --color-brand-highlight: #4c1d95;
     --color-hover: #1c2834;
   }
 }
@@ -209,9 +209,9 @@
   --color-accent: #7f1d1d;
   --color-accent-foreground: #fecaca;
   --color-ring: #f87171;
-  --color-brand: #f87171;
-  --color-brand-foreground: #fca5a5;
-  --color-brand-highlight: #7f1d1d;
+  --color-brand: #8b5cf6;
+  --color-brand-foreground: #a78bfa;
+  --color-brand-highlight: #4c1d95;
 }
 
 html,

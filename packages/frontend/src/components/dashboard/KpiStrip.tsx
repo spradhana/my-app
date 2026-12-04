@@ -15,26 +15,26 @@ function formatCompact(value: unknown, fractionDigits = 0): string {
 const KPI_DEFS = [
   {
     key: 'CreatedSalesUnits',
-    label: 'Created sales',
-    hint: 'Units',
+    label: 'Erstellte Verkäufe',
+    hint: 'Einheiten',
     format: (v: unknown) => formatCompact(v),
   },
   {
     key: 'OpenStores',
-    label: 'Open stores',
-    hint: 'Count',
+    label: 'Offene Filialen',
+    hint: 'Anzahl',
     format: (v: unknown) => formatCompact(v),
   },
   {
     key: 'PLGroupRevenueEUR',
-    label: 'P&L revenue',
+    label: 'P&L-Umsatz',
     hint: 'EUR',
     format: (v: unknown) => formatCompact(v, 1),
   },
   {
     key: 'MAGEWIndex',
-    label: 'MAGEW index',
-    hint: 'Productivity',
+    label: 'MAGEW-Index',
+    hint: 'Produktivität',
     format: (v: unknown) => formatCompact(v, 1),
   },
 ] as const;
@@ -66,7 +66,7 @@ export function KpiStrip({ selectedCountry = null }: KpiStripProps) {
       isLoading={isLoading}
       error={error}
       queryError={queryError}
-      loadingLabel="Loading KPIs…"
+      loadingLabel="KPIs werden geladen…"
       className="min-h-28"
     >
       <div className="grid gap-300 sm:grid-cols-2 xl:grid-cols-4">

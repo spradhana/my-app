@@ -5,7 +5,8 @@
 // </copyright>
 //-----------------------------------------------------------------------
 
-import { Desk, DeskBooking, DeskReservation } from './Desk.js';
+import { Desk, DeskBooking } from './Desk.js';
+import { Employee } from './Employee.js';
 import type { UniversalAppSchema } from '@rayfin-app/shared';
 
 /**
@@ -22,6 +23,6 @@ import type { UniversalAppSchema } from '@rayfin-app/shared';
  * refused at validation time. See the `data-modeling` skill.
  */
 export type { UniversalAppSchema };
-export { Desk, DeskBooking, DeskReservation };
+export { Desk, DeskBooking, Employee };
 
-export const schema = [Desk, DeskBooking, DeskReservation];
+export const schema = [Desk, DeskBooking, Employee];

@@ -17,6 +17,27 @@ vi.mock('@/hooks/use-semantic-model-query', () => ({
   }),
 }));
 
+vi.mock('@/hooks/auth.context', () => ({
+  useAuth: () => ({
+    session: {
+      isAuthenticated: true,
+      user: { email: 'test@example.com' },
+    },
+    isLoading: false,
+  }),
+}));
+
+vi.mock('@/lib/rayfin-client', () => ({
+  getRayfinClient: vi.fn(async () => ({
+    auth: {
+      getSession: () => ({
+        user: { email: 'test@example.com' },
+      }),
+      onSessionChange: () => () => undefined,
+    },
+  })),
+}));
+
 vi.mock('@microsoft/fabric-visuals', () => ({
   VegaVisual: () => null,
   useCssTheme: () => ({}),
@@ -50,7 +71,6 @@ describe('App', () => {
         <App />
       </ThemeContext.Provider>
     );
-    expect(screen.getByText('Store performance')).toBeInTheDocument();
-    expect(screen.getByText('门店业绩')).toBeInTheDocument();
+    expect(screen.getByText('Filialleistung')).toBeInTheDocument();
   });
 });

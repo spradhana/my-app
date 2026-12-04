@@ -34,7 +34,7 @@ const authenticated: OpaqueSession = {
   isAnonymous: false,
 };
 
-const protectedHeading = /Store performance/;
+const protectedHeading = /Filialleistung/;
 
 function service(config: AuthConfig = { kind: 'ready' }): IAuthService {
   return {
